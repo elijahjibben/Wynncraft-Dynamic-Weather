@@ -37,6 +37,8 @@ I recommend disabling rain particles and enabling render vanilla weather in the 
 **Note:** Without Particle Rain, sandstorms will not render in Almuj.\
 If you do not wish to use Particle Rain, edit this mods config and enable "Render Vanilla Snow". It prevents vanilla snow particles from rendering by default.
 
+This mod no longer requires Barriers Don't Block Rain from version 1.3.1+.
+
 ## Note
 This mod is very fresh! Please report bugs you notice, as it is difficult to debug a mod that takes nearly 2 hours to activate in some areas. Feedback is also welcome!\
 **A note on modpacks:** Feel free to implement this mod into your modpacks! This mod was developed for use in my modpack, so check that out too as soon as its available :)
